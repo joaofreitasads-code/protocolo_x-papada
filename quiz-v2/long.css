@@ -2,3 +2,45 @@
 .long-continue:disabled { background: #ead8d4; color: #604d4c; cursor: default; }
 .long-summary dt { font-weight: 700; }
 .long-summary dd { margin: 3px 0 0; color: #604d4c; }
+
+.long-opening {
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.long-opening-kicker,
+.long-opening-audience {
+  font-size: clamp(.92rem, 3.8vw, 1.14rem);
+  font-weight: 760;
+}
+
+.long-opening-kicker {
+  color: #71363d;
+  text-transform: uppercase;
+  letter-spacing: .065em;
+}
+
+.long-opening-name {
+  width: fit-content;
+  max-width: 100%;
+  margin: 7px auto 9px;
+  padding: 5px clamp(16px, 5vw, 32px) 9px;
+  border-radius: 9px;
+  background: #8c3e4a;
+  color: #fff;
+  font-size: clamp(2.2rem, 10vw, 4rem);
+  line-height: 1.02;
+  font-weight: 900;
+  letter-spacing: -.045em;
+  text-transform: uppercase;
+}
+
+.long-opening-audience strong { color: #8c3e4a; }
+
+.long-opening-description {
+  margin: 6px auto 0;
+  max-width: 31ch;
+  color: #604d4c;
+  font-size: .9rem;
+  line-height: 1.45;
+}

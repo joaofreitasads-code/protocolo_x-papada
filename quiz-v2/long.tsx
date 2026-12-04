@@ -49,6 +49,14 @@ function LongQuiz() {
         <img src="/assets/new-logo-v2.webp" width="110" height="55" alt="Xô Papada" />
       </header>
       <main className="quiz-main">
+        {step === 0 && (
+          <div className="long-opening">
+            <p className="long-opening-kicker">O método de 15 dias</p>
+            <p className="long-opening-name">Xô Papada</p>
+            <p className="long-opening-audience">Para mulheres de <strong>18 a 65+ anos</strong></p>
+            <p className="long-opening-description">Uma rotina guiada para cuidar do contorno do rosto.</p>
+          </div>
+        )}
         <section className="quiz-card question-card" aria-labelledby="quiz-heading">
           <div className="progress-info"><span>Etapa {number} de {steps.length}</span></div>
           <progress aria-label="Progresso do quiz" value={number} max={steps.length} />
