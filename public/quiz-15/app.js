@@ -68,7 +68,7 @@
       ] },
       { alert: 'Faça esse teste de 1 minuto e receba um protocolo específico para o seu rosto. Ao final, receba seu diagnóstico grátis.', c: 'gray' },
       { small: '🔒 Suas respostas são privadas e protegidas. Usamos seus dados apenas para montar seu protocolo.' },
-      { small: 'Juliana Saraiva · Personagem virtual criada com IA<br>© 2026 Xô Papada — Todos os direitos reservados.' }
+      { small: '© 2026 Xô Papada — Todos os direitos reservados.' }
     ],
     // 2 — Bem-vindo
     [
@@ -643,7 +643,7 @@
       '<h2 class="sec-title">Perguntas Frequentes</h2><div class="faq">' +
       faq.map(function (f, i) { return '<details' + (i ? '' : ' open') + '><summary>🟢 ' + f[0] + '</summary><p>' + f[1] + '</p></details>'; }).join('') + '</div>' +
       offer + cta() +
-      '<p class="small footer">Juliana Saraiva é uma personagem virtual criada com IA para apresentar o protocolo.<br>Os resultados variam de pessoa para pessoa.<br>© 2026 Xô Papada — Todos os direitos reservados.</p>';
+      '<p class="small footer">Os resultados variam de pessoa para pessoa.<br>© 2026 Xô Papada — Todos os direitos reservados.</p>';
     box.querySelectorAll('[data-buy]').forEach(function (a) {
       a.addEventListener('click', function () { track('InitiateCheckout', 'track', { content_name: 'Protocolo Xô Papada' }); });
     });
