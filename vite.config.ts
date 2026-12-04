@@ -12,6 +12,12 @@ export default defineConfig(() => {
       },
     },
     build: {
+      rolldownOptions: {
+        input: {
+          original: path.resolve(import.meta.dirname, 'index.html'),
+          quizV2: path.resolve(import.meta.dirname, 'quiz-v2/index.html'),
+        },
+      },
       target: 'esnext',
       cssCodeSplit: true,
       assetsInlineLimit: 4096,
