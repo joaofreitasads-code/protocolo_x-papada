@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { ArrowLeft, ArrowRight, Check } from 'lucide-react';
 import { steps } from './long-steps';
+import { presentationPoster, QuizPortrait, RoutineExamples } from './long-visuals';
 import './styles.css';
 import './long.css';
 
@@ -39,7 +40,7 @@ function LongQuiz() {
   }
 
   return (
-    <div className="quiz-shell">
+    <div className="quiz-shell long-quiz">
       <header className="quiz-header">
         {step > 0 && (
           <button type="button" className="back-button" onClick={() => setStep(step - 1)}>
@@ -55,12 +56,16 @@ function LongQuiz() {
             <p className="long-opening-name">Xô Papada</p>
             <p className="long-opening-audience">Para mulheres de <strong>18 a 65+ anos</strong></p>
             <p className="long-opening-description">Uma rotina guiada para cuidar do contorno do rosto.</p>
+            <QuizPortrait step={number} />
           </div>
         )}
         <section className="quiz-card question-card" aria-labelledby="quiz-heading">
           <div className="progress-info"><span>Etapa {number} de {steps.length}</span></div>
           <progress aria-label="Progresso do quiz" value={number} max={steps.length} />
           <h1 id="quiz-heading" ref={heading} tabIndex={-1}>{screen.title}</h1>
+
+          {number > 1 && number < 38 && <QuizPortrait key={number} step={number} />}
+          {number === 18 && <RoutineExamples compact />}
 
           {'options' in screen && (
             <>
@@ -120,7 +125,8 @@ function LongQuiz() {
                 aria-label="Apresentação do Protocolo Xô Papada"
                 controls
                 playsInline
-                preload="metadata"
+                preload="none"
+                poster={presentationPoster}
                 src="https://i.imgur.com/RvFjxh8.mp4"
               />
               <button type="button" className="checkout-button long-continue" onClick={next}>
@@ -137,11 +143,27 @@ function LongQuiz() {
                 <li><Check size={18} aria-hidden="true" /> Sessões de 5 a 10 minutos</li>
                 <li><Check size={18} aria-hidden="true" /> Orientações sobre hábitos do dia a dia</li>
               </ul>
+              <QuizPortrait step={number} />
+              <RoutineExamples />
               <p className="offer-price"><strong>R$ 37,90</strong> no checkout</p>
               <a className="checkout-button" href={checkout.href}>
                 Quero acessar o protocolo <ArrowRight size={18} aria-hidden="true" />
               </a>
               <p className="offer-guarantee">Garantia de 7 dias pelo checkout</p>
+              <div className="long-faq">
+                <details>
+                  <summary>O que eu recebo?</summary>
+                  <p>Um programa digital com aulas de exercícios faciais e orientações para organizar a prática ao longo de 15 dias.</p>
+                </details>
+                <details>
+                  <summary>Quanto tempo dura uma sessão?</summary>
+                  <p>O programa propõe sessões de 5 a 10 minutos para fazer em casa.</p>
+                </details>
+                <details>
+                  <summary>Como funciona a garantia?</summary>
+                  <p>O checkout informa a garantia de 7 dias. Os detalhes da compra aparecem antes do pagamento.</p>
+                </details>
+              </div>
             </>
           )}
         </section>

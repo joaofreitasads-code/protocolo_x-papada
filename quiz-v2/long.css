@@ -44,3 +44,86 @@
   font-size: .9rem;
   line-height: 1.45;
 }
+
+.long-quiz {
+  min-height: 100svh;
+  background: radial-gradient(ellipse at 50% 0, #f5e5db 0, #fcf7f4 480px);
+}
+.long-quiz .quiz-card {
+  border-color: #ead9d2;
+  box-shadow: 0 12px 34px #61233412;
+}
+.long-quiz progress { height: 5px; }
+.long-quiz .long-opening-name {
+  background: linear-gradient(115deg, #721e39, #9e3d5b);
+  box-shadow: 0 7px 16px #68223426;
+}
+.long-quiz .answer {
+  background: #fffdfb;
+  border-color: #e8d7d0;
+}
+.long-quiz .answer:hover, .long-quiz .answer.selected {
+  background: #f8e8ed;
+  border-color: #a34c65;
+}
+.long-portrait {
+  overflow: hidden;
+  margin: 16px 0 0;
+  border: 1px solid #ead9d2;
+  border-radius: 16px;
+  background: #f2e1d8;
+}
+.long-portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-position: center 18%;
+  height: auto;
+  object-fit: cover;
+  object-position: center 36%;
+}
+.long-portrait-opening {
+  border-color: #e5cfc5;
+  box-shadow: 0 12px 30px #61233421;
+}
+.long-portrait-opening img {
+  aspect-ratio: 2.35;
+  object-position: center 8%;
+}
+.long-portrait figcaption, .long-media-note {
+  padding: 7px 11px;
+  color: #60474e;
+  background: #fff9f5;
+  font-size: .73rem;
+}
+.long-quiz video { background: #342128; aspect-ratio: 16 / 9; }
+.long-examples { margin-top: 20px; }
+.long-examples h2 { font-size: 1.2rem; }
+.long-media-note {
+  display: inline-block;
+  margin: 6px 0 10px;
+  border-radius: 7px;
+}
+.long-example-grid { display: grid; gap: 9px; }
+.long-example {
+  display: grid;
+  grid-template-columns: 74px 1fr;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid #eeded7;
+  background: #fff9f6;
+}
+.long-example img { width: 100%; height: 100%; min-height: 90px; object-fit: cover; }
+.long-example div { padding: 9px 11px; }
+.long-example h3 { font-size: .86rem; margin: 0 0 2px; }
+.long-example p { font-size: .8rem; color: #604d4c; }
+.long-example-grid-compact { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.long-example-grid-compact .long-example { display: block; }
+.long-example-grid-compact img { display: block; aspect-ratio: 1; height: auto; min-height: 0; }
+.long-example-grid-compact .long-example div { padding: 7px; }
+.long-example-grid-compact h3 { font-size: .72rem; }
+.long-faq { margin-top: 20px; }
+.long-faq details { padding: 11px 0; border-top: 1px solid #eeded7; }
+.long-faq summary { cursor: pointer; font-weight: 650; font-size: .9rem; }
+.long-faq p { margin-top: 8px; color: #604d4c; font-size: .85rem; }
