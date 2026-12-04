@@ -16,6 +16,7 @@ export default defineConfig(() => {
         input: {
           original: path.resolve(import.meta.dirname, 'index.html'),
           quizV2: path.resolve(import.meta.dirname, 'quiz-v2/index.html'),
+          quiz39: path.resolve(import.meta.dirname, 'quiz-39/index.html'),
         },
       },
       target: 'esnext',
