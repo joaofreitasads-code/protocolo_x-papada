@@ -4,7 +4,7 @@
   /* ===================== CONFIGURAÇÃO ===================== */
   var CHECKOUT = 'https://appdigitalhub.com.br/c/5955893C';
   var VIDEO = 'https://i.imgur.com/RvFjxh8.mp4';
-  var PRECO = 'R$ 37,90';
+  var PRECO = 'R$ 57,90';
   var PRECO_DE = ''; // ex.: 'R$ 97,00' — preencha só se for o preço real anterior
   var GARANTIA_DIAS = 30;
   var PIXEL = '1867124711516258';
