@@ -72,7 +72,7 @@
     ],
     // 2 — Bem-vindo
     [
-      { img: A + 'headline-comparison.webp', alt: 'Antes e depois do contorno do rosto' },
+      { img: A + 'quiz15-elas-conseguiram.webp', alt: 'Alunas do Xô Papada sorrindo' },
       { h: 'Elas conseguiram e <em>você também pode</em>' },
       { t: 'Milhares de pessoas de <strong>{{idade}}</strong> já afinaram o contorno do rosto e se livraram da papada com o Protocolo Xô Papada.' },
       { btn: 'Continuar', green: true },
