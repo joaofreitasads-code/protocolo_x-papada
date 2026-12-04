@@ -162,13 +162,15 @@ function Quiz() {
                   <PlayCircle size={21} aria-hidden="true" /> Abrir vídeo de apresentação
                 </button>
               )}
+              <p className="offer-price"><strong>R$ 37,90</strong> no checkout</p>
               <a
                 className="checkout-button"
                 href={checkout.href}
                 onClick={() => track('InitiateCheckout', 'track', { content_name: 'Protocolo Xô Papada' })}
               >
-                Ver preço e acessar no checkout <ArrowRight size={19} aria-hidden="true" />
+                Quero acessar o protocolo <ArrowRight size={19} aria-hidden="true" />
               </a>
+              <p className="offer-guarantee">Garantia de 7 dias pelo checkout</p>
             </section>
           </div>
         ) : (

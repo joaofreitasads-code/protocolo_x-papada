@@ -136,3 +136,6 @@ video {
   text-decoration: none;
 }
 .checkout-button:hover { background: #73313c; }
+.offer-price { margin-top: 16px; color: #604d4c; }
+.offer-price strong { color: #291b1a; font-size: 1.34rem; }
+.offer-guarantee { margin-top: 10px; color: #604d4c; font-size: .84rem; text-align: center; }
