@@ -60,7 +60,7 @@
   var steps = [
     // 1 — Idade (hero com a expert)
     [
-      { html: '<div class="hero-title"><p class="small" style="font-weight:700;color:#222;letter-spacing:.5px">— O MÉTODO MAIS EFICAZ DE —</p><h1 class="h big"><em>ELIMINAR A PAPADA</em><br>EM 15 DIAS</h1><p class="small">Sem cirurgia, sem enzimas e sem cremes caros · De acordo com a sua idade</p></div>' },
+      { html: '<div class="hero-title"><p class="small" style="font-weight:700;color:#222;letter-spacing:.5px">— O MÉTODO MAIS EFICAZ DE —</p><h1 class="h big"><em>ELIMINAR A PAPADA</em><br>EM 15 DIAS</h1><p class="small">Com o <strong style="color:#a3154b">Método Platisma Ativo</strong> · Sem cirurgia, sem enzimas e sem cremes caros</p></div>' },
       { intro: 'Selecione sua idade para começar 👇🏼' },
       { key: 'idade', side: { src: J + '4.webp', alt: 'Juliana Saraiva, especialista do Xô Papada' }, opts: [
         { l: '18 - 29 anos', v: '18 a 29 anos' }, { l: '30 - 39 anos', v: '30 a 39 anos' },
@@ -89,7 +89,7 @@
     // 4 — Ponte: o método
     [
       { h: 'O Xô Papada é <em>diferente</em> de cremes e massagens comuns' },
-      { t: 'É um protocolo de <strong>exercícios faciais e drenagem</strong> que trabalha os músculos do pescoço e do queixo de forma inteligente, usando <strong>apenas as suas mãos</strong>.' },
+      { t: 'É o <strong>Método Platisma Ativo</strong>: exercícios faciais e drenagem que despertam o <strong>platisma</strong>, o músculo que funciona como uma cinta natural segurando o seu queixo, usando <strong>apenas as suas mãos</strong>.' },
       { img: A + 'metodo-aulas-v3.webp', alt: 'Regiões trabalhadas pelo protocolo' },
       { alert: 'Vou te ajudar a afinar o rosto <strong>em casa</strong>, sem cirurgia e sem aparelhos.', c: 'gray' },
       { btn: 'CONTINUAR →' }
@@ -160,7 +160,7 @@
     [
       { img: A + 'user-new-image.webp', alt: 'Músculo platisma e gordura submentoniana' },
       { h: 'Apenas <em>7 minutos por dia</em> para afinar o rosto sem cirurgia e sem enzimas' },
-      { t: 'Com movimentos simples e específicos, o Xô Papada <strong>ATIVA OS MÚSCULOS PROFUNDOS DO PESCOÇO</strong>, agindo exatamente onde cremes e massagens comuns não conseguem chegar.' },
+      { t: 'Com movimentos simples e específicos, o Método Platisma Ativo <strong>DESPERTA O PLATISMA</strong>, a cinta natural que segura o seu queixo, agindo exatamente onde cremes e massagens comuns não conseguem chegar.' },
       { btn: 'Criar meu protocolo personalizado →' }
     ],
     // 12 — Frequência de cuidados
@@ -210,7 +210,7 @@
       { h: 'Parece que seu tipo de papada é:<br><em>{{tipo}}</em>' },
       { t: 'Seu rosto acumula gordura com facilidade e demora mais para afinar. Mas isso tem jeito. <strong>Montei seu protocolo do jeito certo pro seu tipo de papada</strong>, pra você avançar no seu ritmo e sem sofrer.', when: function () { return /Gordura/.test(S.tipo); } },
       { t: 'Seu rosto retém líquido e incha com facilidade, o que deixa a papada mais marcada. Mas a mudança está ao seu alcance. <strong>Montei seu protocolo do jeito certo pro seu tipo de papada</strong>, pra você avançar no seu ritmo e sem sofrer.', when: function () { return /Retenção/.test(S.tipo); } },
-      { t: 'Os músculos do seu pescoço perderam a firmeza e a pele cede abaixo do queixo. Mas com a rotina certa isso muda. <strong>Montei seu protocolo do jeito certo pro seu tipo de papada</strong>, pra você avançar no seu ritmo e sem sofrer.', when: function () { return /Flacidez/.test(S.tipo); } },
+      { t: 'O seu platisma, a cinta natural do pescoço, perdeu a firmeza e a pele cede abaixo do queixo. Mas com a rotina certa isso muda. <strong>Montei seu protocolo do jeito certo pro seu tipo de papada</strong>, pra você avançar no seu ritmo e sem sofrer.', when: function () { return /Flacidez/.test(S.tipo); } },
       { img: A + 'new-img-3.webp', alt: 'Antes e depois', when: function () { return /Gordura/.test(S.tipo); } },
       { img: A + 'new-img-2.webp', alt: 'Antes e depois', when: function () { return /Retenção/.test(S.tipo); } },
       { img: A + 'new-img-4.webp', alt: 'Antes e depois', when: function () { return /Flacidez/.test(S.tipo); } },
@@ -237,7 +237,7 @@
       { img: J + '13.webp', alt: 'Juliana tranquila, de olhos fechados', cls: 'tall' },
       { h: 'O Xô Papada <em>remodela</em> o contorno do seu rosto' },
       { t: 'Seu protocolo inclui <strong>movimentos suaves e guiados</strong> que trabalham o queixo, o pescoço e a mandíbula sem forçar nada.' },
-      { alert: '🔵 <strong>Firmar o músculo do pescoço</strong> e levantar a pele abaixo do queixo.', c: 'blue' },
+      { alert: '🔵 <strong>Ativar o platisma</strong> e levantar a pele abaixo do queixo.', c: 'blue' },
       { alert: '🔴 <strong>Desinchar o rosto</strong> com drenagem que você mesma faz.', c: 'red' },
       { alert: '⚪ <strong>Definir a linha da mandíbula</strong> com exercícios específicos.', c: 'white' },
       { alert: '🟡 <strong>Aliviar a tensão</strong> no pescoço e na mandíbula.', c: 'yellow' },
@@ -258,7 +258,7 @@
       { h: 'Ótimo, a intensidade do seu protocolo será: <em>{{preferencia}}</em>' },
       { alert: 'Você começará com exercícios adaptados ao <strong>seu nível atual</strong>, mas com progressão <strong>RÁPIDA e CONSTANTE.</strong>', c: 'gray' },
       { args: [
-        { img: A + 'Nar9b-ppd4.webp', title: 'DIAS 1 A 3', text: 'Os músculos do pescoço começam a <strong>despertar</strong>. Menos inchaço ao acordar.' },
+        { img: A + 'Nar9b-ppd4.webp', title: 'DIAS 1 A 3', text: 'O platisma começa a <strong>despertar</strong>. Menos inchaço ao acordar.' },
         { img: A + 'o6kk9-ppd3.webp', title: 'DIAS 4 A 7', text: '<strong>O rosto desincha</strong> e a pele abaixo do queixo começa a firmar.' },
         { img: A + 'rusSg-ppd2.webp', title: 'DIAS 8 A 11', text: '<strong>A papada começa a diminuir</strong> e a mandíbula aparece mais nas fotos.' },
         { img: A + '8gs7z-ppd1.webp', title: 'DIAS 12 A 15', text: '<strong>Contorno definido</strong> e pescoço firme. Até as pessoas próximas notam a diferença.' }
@@ -348,7 +348,7 @@
       { alert: '⚠️ <strong>Atenção:</strong> excesso de peso, retenção de líquido e a postura olhando para baixo favorecem o acúmulo de gordura e a flacidez abaixo do queixo.', c: 'warn' },
       { alert: '📐 Nível da papada: <strong>{{nivel}}</strong>' },
       { alert: '💧 Retenção de líquido: <strong>{{agua}}</strong>' },
-      { alert: '🧬 Músculos do pescoço: <strong>Adormecidos</strong>' },
+      { alert: '🧬 Platisma (cinta natural do pescoço): <strong>Adormecido</strong>' },
       { alert: '😊 Autoestima: <strong>{{autoestima}}</strong>' },
       { alert: '💪 Potencial de transformação: <strong>Alto</strong>' },
       NEXT
@@ -595,7 +595,7 @@
       '<div class="selo">🔒 Compra 100% Segura • ' + GARANTIA_DIAS + ' Dias de Garantia</div></div>';
     var receber = [
       ['Protocolo Personalizado Xô Papada:', 'exercícios de 5 a 10 minutos por dia, adaptados ao seu nível e ao objetivo escolhido no teste.'],
-      ['Sequência de Ativação do Pescoço:', 'movimentos específicos para firmar o músculo abaixo do queixo e definir a mandíbula.'],
+      ['Método Platisma Ativo:', 'a sequência que desperta o platisma, a cinta natural do pescoço, para firmar a pele abaixo do queixo e definir a mandíbula.'],
       ['Desafio Completo de 15 Dias:', 'um cronograma diário, simples e progressivo, mostrando exatamente qual aula fazer em cada dia.'],
       ['Drenagem Facial Guiada:', 'técnicas que você mesma faz para desinchar o rosto pela manhã.'],
       ['Correção de Postura:', 'como evitar o "pescoço de celular" que empurra a papada para frente.']
@@ -614,7 +614,7 @@
       ['E se eu não gostar?', 'Você tem ' + GARANTIA_DIAS + ' dias de garantia. Se não ficar satisfeita, é só pedir o reembolso.']
     ];
     var semanas = [
-      ['Dias 1 a 3 — Ativação:', 'os músculos do pescoço e do queixo começam a ser trabalhados e você aprende a sequência.'],
+      ['Dias 1 a 3 — Ativação do Platisma:', 'você aprende a sequência e o platisma, a cinta natural do pescoço, começa a ser trabalhado.'],
       ['Dias 4 a 7 — Desinchaço:', 'a drenagem diária reduz o inchaço do rosto, principalmente ao acordar.'],
       ['Dias 8 a 11 — Definição:', 'a mandíbula começa a aparecer mais e a pele abaixo do queixo fica mais firme.'],
       ['Dias 12 a 15 — Contorno novo:', 'o rosto fica mais fino nas fotos e você já domina a rotina para manter o resultado.']
