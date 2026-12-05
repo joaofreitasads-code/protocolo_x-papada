@@ -26,7 +26,7 @@ button { font: inherit; }
 .q-progress-bar { height: 100%; width: 0; background: var(--a); transition: width .35s ease; }
 
 /* Layout */
-.q-main { max-width: 480px; margin: 0 auto; padding: 18px 14px 120px; }
+.q-main { max-width: 480px; margin: 0 auto; padding: 18px 14px 40px; }
 .step { display: flex; flex-direction: column; gap: 14px; animation: in .3s ease; }
 @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
@@ -88,8 +88,8 @@ button { font: inherit; }
 .cta.pulse { animation: pulse 1.6s infinite; }
 @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.025); } }
 .cta[disabled] { opacity: .45; cursor: not-allowed; animation: none; }
-.sticky { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 14px calc(14px + env(safe-area-inset-bottom)); background: linear-gradient(to top, #fff 70%, rgba(255,255,255,0)); z-index: 5; }
-.sticky .cta { max-width: 452px; margin: 0 auto; }
+.sticky { padding: 6px 0 0; }
+.sticky .cta { margin: 0 auto; }
 
 /* Ruler */
 .unit { display: flex; justify-content: center; }
