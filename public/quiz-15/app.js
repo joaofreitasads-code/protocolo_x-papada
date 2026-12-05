@@ -360,6 +360,7 @@
       { t: 'A beleza do seu rosto nunca some, ela só precisa do <em>estímulo certo</em> para aparecer de novo.' },
       { alert: 'Você não precisa recorrer a <strong>cirurgia, lipo de papada, enzimas</strong> ou <strong>aparelhos caros.</strong> Descubra como afinar o contorno do rosto de forma natural, com poucos minutos por dia.', c: 'blue' },
       { img: A + 'dep-wpp-1.webp', alt: 'Mensagem de uma aluna' },
+      { video: A + 'quiz15-relato-encenado.mp4', poster: A + 'quiz15-relato-poster.jpg' },
       { btn: 'QUERO COMEÇAR AGORA →' }
     ],
     // 36 — Confiança
@@ -426,6 +427,11 @@
       else if (L.small) { var s = el('p', 'small', fill(L.small)); if (L.style) s.style.cssText = L.style; box.appendChild(s); }
       else if (L.html) box.appendChild(el('div', '', fill(L.html)));
       else if (L.alert) box.appendChild(el('div', 'alert ' + (L.c || ''), fill(L.alert)));
+      else if (L.video) {
+        var vd = el('video', 'img'); vd.src = L.video; vd.poster = L.poster; vd.controls = true; vd.preload = 'metadata';
+        vd.setAttribute('playsinline', ''); vd.style.aspectRatio = '9/16'; vd.style.background = '#000';
+        box.appendChild(vd);
+      }
       else if (L.img) {
         var im = el('img', 'img'); im.src = L.img; im.alt = L.alt || ''; im.decoding = 'async';
         if (L.cls === 'tall') { im.style.aspectRatio = '4/3.2'; im.style.objectFit = 'cover'; im.style.objectPosition = '50% 20%'; }
