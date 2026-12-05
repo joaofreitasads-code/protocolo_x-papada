@@ -9,7 +9,7 @@
   var GARANTIA_DIAS = 30;
   var PIXEL = '1867124711516258';
   var PRODUCTION_HOST = 'protocolo-x-papada-w5c3.vercel.app';
-  var J = '/assets/quiz39/juliana-';
+  var J = '/assets/quiz15/juliana-';
   var A = '/assets/';
 
   /* ===================== TRACKING ===================== */
@@ -62,7 +62,7 @@
     [
       { html: '<div class="hero-title"><p class="small" style="font-weight:700;color:#222;letter-spacing:.5px">— O MÉTODO MAIS EFICAZ DE —</p><h1 class="h big"><em>ELIMINAR A PAPADA</em><br>EM 15 DIAS</h1><p class="small">Com o <strong style="color:#a3154b">Método Platisma Ativo</strong> · Sem cirurgia, sem enzimas e sem cremes caros</p></div>' },
       { intro: 'Selecione sua idade para começar 👇🏼' },
-      { key: 'idade', side: { src: A + 'quiz15-juliana-recorte.webp', cut: true, alt: 'Juliana Saraiva, especialista do Xô Papada' }, opts: [
+      { key: 'idade', side: { src: J + '5.webp', cut: true, alt: 'Juliana Saraiva, especialista do Xô Papada' }, opts: [
         { l: '18 - 29 anos', v: '18 a 29 anos' }, { l: '30 - 39 anos', v: '30 a 39 anos' },
         { l: '40 - 49 anos', v: '40 a 49 anos' }, { l: '50 - 59 anos', v: '50 a 59 anos' }, { l: '+ 60 anos', v: 'mais de 60 anos' }
       ] },
@@ -492,7 +492,7 @@
     });
     if (L.side) {
       var wrap = el('div', 'side' + (L.side.left ? ' left' : ''));
-      var im = el('img', 'side-img' + (L.side.cut ? ' cut' : '')); im.src = L.side.src; im.alt = L.side.alt || '';
+      var im = el('img', 'side-img cut'); im.src = L.side.src; im.alt = L.side.alt || '';
       im.style.objectPosition = '50% 15%';
       if (L.side.left) { wrap.appendChild(im); wrap.appendChild(list); } else { wrap.appendChild(list); wrap.appendChild(im); }
       box.appendChild(wrap);
@@ -628,7 +628,7 @@
     box.innerHTML =
       '<h1 class="h big">Seu protocolo Xô Papada está <em>pronto!</em></h1>' +
       '<p class="t">Assista ao vídeo abaixo e veja exatamente como funciona.</p>' +
-      '<video class="video" controls playsinline preload="metadata" poster="' + J + '18.webp" src="' + VIDEO + '"></video>' +
+      '<video class="video" controls playsinline preload="metadata" poster="' + J + 'video-poster.jpg" src="' + VIDEO + '"></video>' +
       cta() +
       '<h2 class="sec-title">O que você vai receber</h2><div class="list">' +
       receber.map(function (r) { return '<div class="alert"><strong>' + r[0] + '</strong> ' + r[1] + '</div>'; }).join('') + '</div>' +
