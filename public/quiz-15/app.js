@@ -397,6 +397,25 @@
   }
   var ARROW = '<svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
 
+  // Som curto de "ok" ao marcar uma opção (gerado no navegador, sem arquivo)
+  var actx = null;
+  function ding() {
+    try {
+      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      if (actx.state === 'suspended') actx.resume();
+      var t = actx.currentTime;
+      [[880, 0], [1318.5, 0.07]].forEach(function (n) {
+        var o = actx.createOscillator(), g = actx.createGain();
+        o.type = 'sine'; o.frequency.value = n[0];
+        g.gain.setValueAtTime(0.0001, t + n[1]);
+        g.gain.exponentialRampToValueAtTime(0.18, t + n[1] + 0.01);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + n[1] + 0.22);
+        o.connect(g); g.connect(actx.destination);
+        o.start(t + n[1]); o.stop(t + n[1] + 0.25);
+      });
+    } catch (e) {}
+  }
+
   function go(i, push) {
     timers.forEach(clearTimeout); timers = [];
     if (push !== false) hist.push(cur);
@@ -478,12 +497,13 @@
         if (!started) { started = true; track('QuizPapada15Start'); }
         if (L.multi) {
           var k = sel.indexOf(v);
-          if (k > -1) sel.splice(k, 1); else sel.push(v);
+          if (k > -1) sel.splice(k, 1); else { sel.push(v); ding(); }
           b.classList.toggle('on');
           if (noneBtn) noneBtn.classList.remove('on');
           refresh();
         } else {
           S[L.key] = v;
+          ding();
           b.classList.add('on');
           setTimeout(next, 220);
         }
@@ -501,7 +521,7 @@
       var nl = el('div', 'opts');
       noneBtn = el('button', 'opt', '<span class="lbl">' + L.none + '</span>' + ARROW);
       noneBtn.type = 'button';
-      noneBtn.onclick = function () { sel.length = 0; S[L.key] = []; next(); };
+      noneBtn.onclick = function () { ding(); sel.length = 0; S[L.key] = []; next(); };
       nl.appendChild(noneBtn); box.appendChild(nl);
     }
   }
