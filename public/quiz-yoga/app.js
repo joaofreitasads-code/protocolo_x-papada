@@ -649,7 +649,7 @@
     box.innerHTML =
       '<h1 class="h big">Seu Ritual Yoga Asiático está <em>pronto!</em></h1>' +
       '<p class="t">Assista ao vídeo abaixo e veja exatamente como funciona.</p>' +
-      '<video class="video" controls playsinline preload="metadata" poster="' + J + 'video-poster.jpg" src="' + VIDEO + '"></video>' +
+      '<video class="video" controls playsinline preload="metadata" poster="' + R + 'video-poster.jpg" src="' + VIDEO + '"></video>' +
       cta() +
       '<h2 class="sec-title">O que você vai receber</h2><div class="list">' +
       receber.map(function (r) { return '<div class="alert"><strong>' + r[0] + '</strong> ' + r[1] + '</div>'; }).join('') + '</div>' +
