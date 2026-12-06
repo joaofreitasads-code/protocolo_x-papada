@@ -63,7 +63,7 @@
     [
       { html: '<div class="hero-title"><p class="small" style="font-weight:700;color:#222;letter-spacing:.5px">— O MÉTODO MAIS EFICAZ DE —</p><h1 class="h big"><em>ELIMINAR A PAPADA</em><br>EM 15 DIAS</h1><p class="small">Com o <strong style="color:#a3154b">Ritual Yoga Asiático</strong> · Sem cirurgia, sem enzimas e sem cremes caros</p></div>' },
       { intro: 'Selecione sua idade para começar 👇🏼' },
-      { key: 'idade', side: { src: R + 'expert.webp', cut: true, alt: 'Especialista do Ritual Yoga Asiático' }, opts: [
+      { key: 'idade', side: { src: R + 'pose-perfil.webp', cut: true, alt: 'Especialista do Ritual Yoga Asiático' }, opts: [
         { l: '18 - 29 anos', v: '18 a 29 anos' }, { l: '30 - 39 anos', v: '30 a 39 anos' },
         { l: '40 - 49 anos', v: '40 a 49 anos' }, { l: '50 - 59 anos', v: '50 a 59 anos' }, { l: '+ 60 anos', v: 'mais de 60 anos' }
       ] },
@@ -83,7 +83,7 @@
     [
       { h: 'Você já experimentou o <em>yoga facial para papada?</em>' },
       { sub: 'Você não precisa de experiência, a maioria das nossas alunas começa do zero' },
-      { key: 'conhece', side: { src: R + 'expert.webp', left: true, alt: 'Especialista do Ritual Yoga Asiático' }, opts: [
+      { key: 'conhece', side: { src: R + 'pose-explicando.webp', left: true, alt: 'Especialista do Ritual Yoga Asiático' }, opts: [
         { l: 'Sim, já pratiquei' }, { l: 'Já ouvi falar' }, { l: 'Nunca fiz, mas tenho interesse' }
       ] }
     ],
@@ -172,19 +172,19 @@
     // 13 — Movimento
     [
       { h: 'Você se sente <em>confortável</em> fazendo esse movimento?' },
-      { img: R + 'expert.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
+      { img: R + 'pose-queixo.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
       { key: 'movimento', grid: 'grid2', plain: true, opts: [{ l: 'Não' }, { l: 'Sim' }] }
     ],
     // 14 — Celular (postura)
     [
       { h: 'Quantas horas por dia você passa <em>olhando para o celular</em>?' },
-      { img: R + 'expert.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
+      { img: R + 'pose-celular.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
       { key: 'celular', opts: [{ l: 'Menos de 2 horas' }, { l: '2 - 4 horas' }, { l: '4 - 6 horas' }, { l: 'Mais de 6 horas' }] }
     ],
     // 15 — Firmeza
     [
       { h: 'Como está a <em>firmeza</em> da pele do seu pescoço?' },
-      { img: R + 'expert.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
+      { img: R + 'pose-espelho.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
       { key: 'firmeza', opts: [{ l: 'Firme' }, { l: 'Um pouco flácida' }, { l: 'Bem flácida' }, { l: 'Não tenho certeza' }] }
     ],
     // 16 — Dia típico
@@ -220,7 +220,7 @@
     // 19 — Última vez
     [
       { h: 'Quando foi a última vez que você <em>amou uma foto sua</em> de perfil?' },
-      { key: 'ultima', side: { src: R + 'expert.webp', left: true, alt: 'Especialista do Ritual Yoga Asiático' }, opts: [
+      { key: 'ultima', side: { src: R + 'pose-pensando.webp', left: true, alt: 'Especialista do Ritual Yoga Asiático' }, opts: [
         { l: 'Menos de 1 ano atrás' }, { l: '1 - 3 anos atrás' }, { l: 'Mais de 3 anos' }, { l: 'Nem me lembro' }
       ] }
     ],
@@ -235,7 +235,7 @@
     ],
     // 21 — Ponte: benefícios
     [
-      { img: R + 'expert.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
+      { img: R + 'pose-tablet.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
       { h: 'O Ritual Yoga Asiático <em>remodela</em> o contorno do seu rosto' },
       { t: 'Seu protocolo inclui <strong>movimentos suaves e guiados</strong> que trabalham o queixo, o pescoço e a mandíbula sem forçar nada.' },
       { alert: '🔵 <strong>Ativar o platisma</strong> e levantar a pele abaixo do queixo.', c: 'blue' },
@@ -356,7 +356,7 @@
     ],
     // 35 — Ponte: autoestima
     [
-      { img: R + 'expert.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
+      { img: R + 'pose-maos-juntas.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
       { h: 'O Ritual Yoga Asiático devolve a <em>firmeza</em>, a <em>definição</em> e a sua <em>autoestima</em> 🔥' },
       { t: 'A beleza do seu rosto nunca some, ela só precisa do <em>estímulo certo</em> para aparecer de novo.' },
       { alert: 'Você não precisa recorrer a <strong>cirurgia, lipo de papada, enzimas</strong> ou <strong>aparelhos caros.</strong> Descubra como afinar o contorno do rosto de forma natural, com poucos minutos por dia.', c: 'blue' },
