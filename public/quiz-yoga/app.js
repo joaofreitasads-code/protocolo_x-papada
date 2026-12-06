@@ -10,6 +10,7 @@
   var PIXEL = '1867124711516258';
   var PRODUCTION_HOST = 'protocolo-x-papada-w5c3.vercel.app';
   var J = '/assets/quiz15/juliana-';
+  var R = '/assets/ritual/';
   var A = '/assets/';
 
   /* ===================== TRACKING ===================== */
@@ -60,21 +61,21 @@
   var steps = [
     // 1 — Idade (hero com a expert)
     [
-      { html: '<div class="hero-title"><p class="small" style="font-weight:700;color:#222;letter-spacing:.5px">— O MÉTODO MAIS EFICAZ DE —</p><h1 class="h big"><em>ELIMINAR A PAPADA</em><br>EM 15 DIAS</h1><p class="small">Com o <strong style="color:#a3154b">Yoga Facial Asiático</strong> · Sem cirurgia, sem enzimas e sem cremes caros</p></div>' },
+      { html: '<div class="hero-title"><p class="small" style="font-weight:700;color:#222;letter-spacing:.5px">— O MÉTODO MAIS EFICAZ DE —</p><h1 class="h big"><em>ELIMINAR A PAPADA</em><br>EM 15 DIAS</h1><p class="small">Com o <strong style="color:#a3154b">Ritual Yoga Asiático</strong> · Sem cirurgia, sem enzimas e sem cremes caros</p></div>' },
       { intro: 'Selecione sua idade para começar 👇🏼' },
-      { key: 'idade', side: { src: J + '5.webp', cut: true, alt: 'Juliana Saraiva, especialista do Xô Papada' }, opts: [
+      { key: 'idade', side: { src: R + 'expert.webp', cut: true, alt: 'Especialista do Ritual Yoga Asiático' }, opts: [
         { l: '18 - 29 anos', v: '18 a 29 anos' }, { l: '30 - 39 anos', v: '30 a 39 anos' },
         { l: '40 - 49 anos', v: '40 a 49 anos' }, { l: '50 - 59 anos', v: '50 a 59 anos' }, { l: '+ 60 anos', v: 'mais de 60 anos' }
       ] },
       { alert: 'Faça esse teste de 1 minuto e receba um protocolo específico para o seu rosto. Ao final, receba seu diagnóstico grátis.', c: 'gray' },
       { small: '🔒 Suas respostas são privadas e protegidas. Usamos seus dados apenas para montar seu protocolo.' },
-      { small: '© 2026 Xô Papada — Todos os direitos reservados.' }
+      { small: '© 2026 Ritual Yoga Asiático — Todos os direitos reservados.' }
     ],
     // 2 — Bem-vindo
     [
-      { img: A + 'quiz15-elas-conseguiram.webp', alt: 'Alunas do Xô Papada sorrindo' },
+      { img: A + 'quiz15-elas-conseguiram.webp', alt: 'Alunas do Ritual Yoga Asiático sorrindo' },
       { h: 'Elas conseguiram e <em>você também pode</em>' },
-      { t: 'Milhares de pessoas de <strong>{{idade}}</strong> já afinaram o contorno do rosto e se livraram da papada com o Protocolo Xô Papada.' },
+      { t: 'Milhares de pessoas de <strong>{{idade}}</strong> já afinaram o contorno do rosto e se livraram da papada com o Ritual Yoga Asiático.' },
       { btn: 'Continuar', green: true },
       { small: '🔥 As vagas com condição especial encerram hoje...' }
     ],
@@ -82,14 +83,14 @@
     [
       { h: 'Você já experimentou o <em>yoga facial para papada?</em>' },
       { sub: 'Você não precisa de experiência, a maioria das nossas alunas começa do zero' },
-      { key: 'conhece', side: { src: J + '6.webp', left: true, alt: 'Juliana apresentando o método' }, opts: [
+      { key: 'conhece', side: { src: R + 'expert.webp', left: true, alt: 'Especialista do Ritual Yoga Asiático' }, opts: [
         { l: 'Sim, já pratiquei' }, { l: 'Já ouvi falar' }, { l: 'Nunca fiz, mas tenho interesse' }
       ] }
     ],
     // 4 — Ponte: o método
     [
-      { h: 'O Xô Papada é <em>diferente</em> de cremes e massagens comuns' },
-      { t: 'É o <strong>Yoga Facial Asiático</strong>: posturas e exercícios faciais com drenagem que despertam o <strong>platisma</strong>, o músculo que funciona como uma cinta natural segurando o seu queixo, usando <strong>apenas as suas mãos</strong>.' },
+      { h: 'O Ritual Yoga Asiático é <em>diferente</em> de cremes e massagens comuns' },
+      { t: 'É o <strong>Ritual Yoga Asiático</strong>: posturas e exercícios faciais com drenagem que despertam o <strong>platisma</strong>, o músculo que funciona como uma cinta natural segurando o seu queixo, usando <strong>apenas as suas mãos</strong>.' },
       { img: A + 'metodo-aulas-v3.webp', alt: 'Regiões trabalhadas pelo protocolo' },
       { alert: 'Vou te ajudar a afinar o rosto <strong>em casa</strong>, sem cirurgia e sem aparelhos.', c: 'gray' },
       { btn: 'CONTINUAR →' }
@@ -151,7 +152,7 @@
     ],
     // 10 — Ponte: foco
     [
-      { img: A + 'metodo-aulas.webp', alt: 'Aulas em vídeo do Xô Papada' },
+      { img: A + 'ritual/metodo-aulas.webp', alt: 'Aulas em vídeo do Ritual Yoga Asiático' },
       { h: 'Conquiste finalmente um <em>rosto fino</em> e um <em>pescoço firme</em> sem sair de casa' },
       { t: 'Eu gravei aulas em vídeo para você saber exatamente o que fazer. Seu protocolo será focado em <em>{{foco}}</em>, respeitando o seu ritmo e o seu rosto.' },
       NEXT
@@ -160,7 +161,7 @@
     [
       { img: A + 'user-new-image.webp', alt: 'Músculo platisma e gordura submentoniana' },
       { h: 'Apenas <em>7 minutos por dia</em> para afinar o rosto sem cirurgia e sem enzimas' },
-      { t: 'Com movimentos simples e específicos, o Yoga Facial Asiático <strong>DESPERTA O PLATISMA</strong>, a cinta natural que segura o seu queixo, agindo exatamente onde cremes e massagens comuns não conseguem chegar.' },
+      { t: 'Com movimentos simples e específicos, o Ritual Yoga Asiático <strong>DESPERTA O PLATISMA</strong>, a cinta natural que segura o seu queixo, agindo exatamente onde cremes e massagens comuns não conseguem chegar.' },
       { btn: 'Criar meu protocolo personalizado →' }
     ],
     // 12 — Frequência de cuidados
@@ -171,19 +172,19 @@
     // 13 — Movimento
     [
       { h: 'Você se sente <em>confortável</em> fazendo esse movimento?' },
-      { img: J + '3.webp', alt: 'Juliana inclinando a cabeça e indicando o queixo', cls: 'tall' },
+      { img: R + 'expert.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
       { key: 'movimento', grid: 'grid2', plain: true, opts: [{ l: 'Não' }, { l: 'Sim' }] }
     ],
     // 14 — Celular (postura)
     [
       { h: 'Quantas horas por dia você passa <em>olhando para o celular</em>?' },
-      { img: J + '7.webp', alt: 'Juliana olhando o celular', cls: 'tall' },
+      { img: R + 'expert.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
       { key: 'celular', opts: [{ l: 'Menos de 2 horas' }, { l: '2 - 4 horas' }, { l: '4 - 6 horas' }, { l: 'Mais de 6 horas' }] }
     ],
     // 15 — Firmeza
     [
       { h: 'Como está a <em>firmeza</em> da pele do seu pescoço?' },
-      { img: J + '8.webp', alt: 'Juliana observando o rosto no espelho', cls: 'tall' },
+      { img: R + 'expert.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
       { key: 'firmeza', opts: [{ l: 'Firme' }, { l: 'Um pouco flácida' }, { l: 'Bem flácida' }, { l: 'Não tenho certeza' }] }
     ],
     // 16 — Dia típico
@@ -211,15 +212,15 @@
       { t: 'Seu rosto acumula gordura com facilidade e demora mais para afinar. Mas isso tem jeito. <strong>Montei seu protocolo do jeito certo pro seu tipo de papada</strong>, pra você avançar no seu ritmo e sem sofrer.', when: function () { return /Gordura/.test(S.tipo); } },
       { t: 'Seu rosto retém líquido e incha com facilidade, o que deixa a papada mais marcada. Mas a mudança está ao seu alcance. <strong>Montei seu protocolo do jeito certo pro seu tipo de papada</strong>, pra você avançar no seu ritmo e sem sofrer.', when: function () { return /Retenção/.test(S.tipo); } },
       { t: 'O seu platisma, a cinta natural do pescoço, perdeu a firmeza e a pele cede abaixo do queixo. Mas com a rotina certa isso muda. <strong>Montei seu protocolo do jeito certo pro seu tipo de papada</strong>, pra você avançar no seu ritmo e sem sofrer.', when: function () { return /Flacidez/.test(S.tipo); } },
-      { img: A + 'new-img-3.webp', alt: 'Antes e depois', when: function () { return /Gordura/.test(S.tipo); } },
-      { img: A + 'new-img-2.webp', alt: 'Antes e depois', when: function () { return /Retenção/.test(S.tipo); } },
-      { img: A + 'new-img-4.webp', alt: 'Antes e depois', when: function () { return /Flacidez/.test(S.tipo); } },
+      { img: A + 'ritual/antes-depois-3.webp', alt: 'Antes e depois', when: function () { return /Gordura/.test(S.tipo); } },
+      { img: A + 'ritual/antes-depois-2.webp', alt: 'Antes e depois', when: function () { return /Retenção/.test(S.tipo); } },
+      { img: A + 'ritual/antes-depois-4.webp', alt: 'Antes e depois', when: function () { return /Flacidez/.test(S.tipo); } },
       NEXT
     ],
     // 19 — Última vez
     [
       { h: 'Quando foi a última vez que você <em>amou uma foto sua</em> de perfil?' },
-      { key: 'ultima', side: { src: J + '14.webp', left: true, alt: 'Juliana olhando por cima do ombro' }, opts: [
+      { key: 'ultima', side: { src: R + 'expert.webp', left: true, alt: 'Especialista do Ritual Yoga Asiático' }, opts: [
         { l: 'Menos de 1 ano atrás' }, { l: '1 - 3 anos atrás' }, { l: 'Mais de 3 anos' }, { l: 'Nem me lembro' }
       ] }
     ],
@@ -234,8 +235,8 @@
     ],
     // 21 — Ponte: benefícios
     [
-      { img: J + '13.webp', alt: 'Juliana tranquila, de olhos fechados', cls: 'tall' },
-      { h: 'O Xô Papada <em>remodela</em> o contorno do seu rosto' },
+      { img: R + 'expert.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
+      { h: 'O Ritual Yoga Asiático <em>remodela</em> o contorno do seu rosto' },
       { t: 'Seu protocolo inclui <strong>movimentos suaves e guiados</strong> que trabalham o queixo, o pescoço e a mandíbula sem forçar nada.' },
       { alert: '🔵 <strong>Ativar o platisma</strong> e levantar a pele abaixo do queixo.', c: 'blue' },
       { alert: '🔴 <strong>Desinchar o rosto</strong> com drenagem que você mesma faz.', c: 'red' },
@@ -250,7 +251,7 @@
       { sub: 'Você pode mudar isso depois.' },
       { key: 'preferencia', opts: [
         { l: 'Bem leve', e: '🌱' }, { l: 'Intermediário', e: '🌿' }, { l: 'Mais intenso', e: '⚡' },
-        { l: 'Prefiro que a Juliana decida', v: 'Juliana decide por mim', e: '💗' }
+        { l: 'Prefiro que a especialista decida', v: 'A especialista decide por mim', e: '💗' }
       ] }
     ],
     // 23 — Ponte: evolução em 15 dias
@@ -322,15 +323,15 @@
     [
       { h: 'É assim que a <em>evolução do seu rosto</em> se parece' },
       { t: 'Com base nas suas respostas até agora, <strong>identificamos que você está entre as pessoas com mais chances de eliminar a papada!</strong>' },
-      { img: A + 'grafico-novo.webp', alt: 'Evolução do contorno do pescoço em 15 dias' },
+      { img: A + 'ritual/grafico.webp', alt: 'Evolução do contorno do pescoço em 15 dias' },
       { btn: 'Concluir meu teste →' }
     ],
     // 32 — Carregando
     [
       { h: 'Aguarde, estamos criando<br><em>seu protocolo personalizado</em>' },
-      { loading: { secs: 6, imgs: [A + 'new-img-1.webp', A + 'new-img-2.webp', A + 'new-img-3.webp', A + 'new-img-4.webp'] } },
+      { loading: { secs: 6, imgs: [A + 'ritual/antes-depois-1.webp', A + 'ritual/antes-depois-2.webp', A + 'ritual/antes-depois-3.webp', A + 'ritual/antes-depois-4.webp'] } },
       { small: 'Resultados de alunas e alunos do protocolo.' },
-      { html: '<div class="badge"><strong>Milhares de pessoas</strong><span>já começaram sua jornada com o Xô Papada</span><span class="stars">★★★★★</span></div>' }
+      { html: '<div class="badge"><strong>Milhares de pessoas</strong><span>já começaram sua jornada com o Ritual Yoga Asiático</span><span class="stars">★★★★★</span></div>' }
     ],
     // 33 — Previsão
     [
@@ -355,8 +356,8 @@
     ],
     // 35 — Ponte: autoestima
     [
-      { img: J + '8.webp', alt: 'Juliana segurando um espelho', cls: 'tall' },
-      { h: 'O Xô Papada devolve a <em>firmeza</em>, a <em>definição</em> e a sua <em>autoestima</em> 🔥' },
+      { img: R + 'expert.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
+      { h: 'O Ritual Yoga Asiático devolve a <em>firmeza</em>, a <em>definição</em> e a sua <em>autoestima</em> 🔥' },
       { t: 'A beleza do seu rosto nunca some, ela só precisa do <em>estímulo certo</em> para aparecer de novo.' },
       { alert: 'Você não precisa recorrer a <strong>cirurgia, lipo de papada, enzimas</strong> ou <strong>aparelhos caros.</strong> Descubra como afinar o contorno do rosto de forma natural, com poucos minutos por dia.', c: 'blue' },
       { img: A + 'dep-wpp-1.webp', alt: 'Mensagem de uma aluna' },
@@ -372,7 +373,7 @@
     ],
     // 37 — Plano quase pronto
     [
-      { h: 'Seu protocolo Xô Papada está <em>quase pronto!</em>' },
+      { h: 'Seu Ritual Yoga Asiático está <em>quase pronto!</em>' },
       { compare: true },
       { alert: '🎯 <strong style="color:var(--a)">Foco do protocolo:</strong> {{foco}}, com exercícios para o tipo <strong>{{tipo}}</strong>.', c: 'blue' },
       { alert: '📅 Não se preocupe, o método é simples e cabe na sua rotina: poucos minutos por dia, em casa.', c: 'white' },
@@ -620,8 +621,8 @@
       '<div class="sub">Pagamento único • Acesso completo ao protocolo</div>' +
       '<div class="selo">🔒 Compra 100% Segura • ' + GARANTIA_DIAS + ' Dias de Garantia</div></div>';
     var receber = [
-      ['Protocolo Personalizado Xô Papada:', 'exercícios de 5 a 10 minutos por dia, adaptados ao seu nível e ao objetivo escolhido no teste.'],
-      ['Yoga Facial Asiático:', 'a sequência que desperta o platisma, a cinta natural do pescoço, para firmar a pele abaixo do queixo e definir a mandíbula.'],
+      ['Ritual Personalizado:', 'exercícios de 5 a 10 minutos por dia, adaptados ao seu nível e ao objetivo escolhido no teste.'],
+      ['Ritual Yoga Asiático:', 'a sequência que desperta o platisma, a cinta natural do pescoço, para firmar a pele abaixo do queixo e definir a mandíbula.'],
       ['Desafio Completo de 15 Dias:', 'um cronograma diário, simples e progressivo, mostrando exatamente qual aula fazer em cada dia.'],
       ['Drenagem Facial Guiada:', 'técnicas que você mesma faz para desinchar o rosto pela manhã.'],
       ['Correção de Postura:', 'como evitar o "pescoço de celular" que empurra a papada para frente.']
@@ -646,14 +647,14 @@
       ['Dias 12 a 15 — Contorno novo:', 'o rosto fica mais fino nas fotos e você já domina a rotina para manter o resultado.']
     ];
     box.innerHTML =
-      '<h1 class="h big">Seu protocolo Xô Papada está <em>pronto!</em></h1>' +
+      '<h1 class="h big">Seu Ritual Yoga Asiático está <em>pronto!</em></h1>' +
       '<p class="t">Assista ao vídeo abaixo e veja exatamente como funciona.</p>' +
       '<video class="video" controls playsinline preload="metadata" poster="' + J + 'video-poster.jpg" src="' + VIDEO + '"></video>' +
       cta() +
       '<h2 class="sec-title">O que você vai receber</h2><div class="list">' +
       receber.map(function (r) { return '<div class="alert"><strong>' + r[0] + '</strong> ' + r[1] + '</div>'; }).join('') + '</div>' +
       '<h2 class="sec-title">Aulas fáceis de seguir e feitas <em style="font-style:normal;color:var(--a)">pra iniciantes!</em></h2>' +
-      '<img class="img" src="' + A + 'metodo-aulas.webp" alt="Área de aulas do Xô Papada" loading="lazy">' +
+      '<img class="img" src="' + A + 'ritual/metodo-aulas.webp" alt="Área de aulas do Ritual Yoga Asiático" loading="lazy">' +
       offer + cta() +
       '<h2 class="sec-title">⭐⭐⭐⭐⭐<br>Resultados que nos <em style="font-style:normal;color:var(--a)">enchem de orgulho</em></h2>' +
       '<div class="carousel">' + ['depoimento-2', 'depoimento-novo', 'depoimento-3', 'dep1', 'dep2', 'dep3', 'antdps'].map(function (f) {
@@ -669,9 +670,9 @@
       '<h2 class="sec-title">Perguntas Frequentes</h2><div class="faq">' +
       faq.map(function (f, i) { return '<details' + (i ? '' : ' open') + '><summary>🟢 ' + f[0] + '</summary><p>' + f[1] + '</p></details>'; }).join('') + '</div>' +
       offer + cta() +
-      '<p class="small footer">Os resultados variam de pessoa para pessoa.<br>© 2026 Xô Papada — Todos os direitos reservados.</p>';
+      '<p class="small footer">Os resultados variam de pessoa para pessoa.<br>© 2026 Ritual Yoga Asiático — Todos os direitos reservados.</p>';
     box.querySelectorAll('[data-buy]').forEach(function (a) {
-      a.addEventListener('click', function () { track('InitiateCheckout', 'track', { content_name: 'Protocolo Xô Papada' }); });
+      a.addEventListener('click', function () { track('InitiateCheckout', 'track', { content_name: 'Ritual Yoga Asiático' }); });
     });
     var v = box.querySelector('video'), played = false;
     v.addEventListener('play', function () { if (!played) { played = true; track('QuizYogaFacialVideoPlay'); } });
