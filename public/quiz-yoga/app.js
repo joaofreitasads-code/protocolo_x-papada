@@ -172,7 +172,7 @@
     // 13 — Movimento
     [
       { h: 'Você se sente <em>confortável</em> fazendo esse movimento?' },
-      { img: R + 'pose-queixo.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
+      { img: R + 'pose-queixo-2.webp', alt: 'Especialista do Ritual Yoga Asiático', cls: 'tall' },
       { key: 'movimento', grid: 'grid2', plain: true, opts: [{ l: 'Não' }, { l: 'Sim' }] }
     ],
     // 14 — Celular (postura)
