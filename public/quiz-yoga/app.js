@@ -3,7 +3,7 @@
 
   /* ===================== CONFIGURAÇÃO ===================== */
   var CHECKOUT = 'https://appdigitalhub.com.br/c/5955893C';
-  var VIDEO = 'https://i.imgur.com/RvFjxh8.mp4';
+  var VIDEO = '/assets/ritual/vsl.mp4';
   var PRECO = 'R$ 57,90';
   var PRECO_DE = ''; // ex.: 'R$ 97,00' — preencha só se for o preço real anterior
   var GARANTIA_DIAS = 30;
@@ -651,7 +651,7 @@
     box.innerHTML =
       '<h1 class="h big">Seu Ritual Yoga Asiático está <em>pronto!</em></h1>' +
       '<p class="t">Assista ao vídeo abaixo e veja exatamente como funciona.</p>' +
-      '<video class="video" controls playsinline preload="metadata" poster="' + R + 'video-poster.jpg" src="' + VIDEO + '"></video>' +
+      '<video class="video" controls playsinline preload="none" poster="' + R + 'vsl-poster.jpg" src="' + VIDEO + '"></video>' +
       cta() +
       '<h2 class="sec-title">O que você vai receber</h2><div class="list">' +
       receber.map(function (r) { return '<div class="alert"><strong>' + r[0] + '</strong> ' + r[1] + '</div>'; }).join('') + '</div>' +
