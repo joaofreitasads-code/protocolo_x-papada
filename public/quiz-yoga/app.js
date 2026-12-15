@@ -63,7 +63,7 @@
     [
       { html: '<div class="hero-title"><p class="small" style="font-weight:700;color:#222;letter-spacing:.5px">— O MÉTODO MAIS EFICAZ DE —</p><h1 class="h big"><em>ELIMINAR A PAPADA</em><br>EM 15 DIAS</h1><p class="small">Com o <strong style="color:#a3154b">Ritual Yoga Asiático</strong> · Sem cirurgia, sem enzimas e sem cremes caros</p></div>' },
       { intro: 'Selecione sua idade para começar 👇🏼' },
-      { key: 'idade', side: { src: R + 'antes-depois-especialista.webp', cut: true, nofade: true, caption: 'Imagem ilustrativa', alt: 'Antes e depois ilustrativo da especialista' }, opts: [
+      { key: 'idade', side: { src: R + 'especialista-perfil.webp', cut: true, alt: 'Especialista do Ritual Yoga Asiático' }, opts: [
         { l: '18 - 29 anos', v: '18 a 29 anos' }, { l: '30 - 39 anos', v: '30 a 39 anos' },
         { l: '40 - 49 anos', v: '40 a 49 anos' }, { l: '50 - 59 anos', v: '50 a 59 anos' }, { l: '+ 60 anos', v: 'mais de 60 anos' }
       ] },
